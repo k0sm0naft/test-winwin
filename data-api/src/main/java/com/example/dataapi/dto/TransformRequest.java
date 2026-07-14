@@ -1,5 +1,9 @@
 package com.example.dataapi.dto;
 
-public record TransformRequest() {
+import jakarta.validation.constraints.NotBlank;
+
+public record TransformRequest(
+    @NotBlank String text
+) {
 
 }

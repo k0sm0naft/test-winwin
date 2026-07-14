@@ -1,5 +1,7 @@
 package com.example.dataapi.dto;
 
-public record TransformResponse() {
+public record TransformResponse(
+    String result
+) {
 
 }
