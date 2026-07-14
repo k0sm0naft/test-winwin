@@ -19,3 +19,6 @@ jwt:
 
 internal:
   token: ${INTERNAL_TOKEN:supersecrettoken}
+
+data-api:
+  url: ${DATA_API_URL:http://localhost:8081}
