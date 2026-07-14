@@ -15,6 +15,7 @@ server:
 
 jwt:
   secret: ${JWT_SECRET:mySuperSecretKeyForDevelopmentTestForWinWIn6543135135464}
+  expiration: ${JWT_EXPIRATION:86400000}
 
 internal:
   token: ${INTERNAL_TOKEN:supersecrettoken}
